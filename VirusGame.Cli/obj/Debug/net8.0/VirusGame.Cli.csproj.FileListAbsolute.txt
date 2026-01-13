@@ -1,0 +1,14 @@
+/home/olivia3/VirusGame/VirusGame.Cli/bin/Debug/net8.0/VirusGame.Cli
+/home/olivia3/VirusGame/VirusGame.Cli/bin/Debug/net8.0/VirusGame.Cli.deps.json
+/home/olivia3/VirusGame/VirusGame.Cli/bin/Debug/net8.0/VirusGame.Cli.runtimeconfig.json
+/home/olivia3/VirusGame/VirusGame.Cli/bin/Debug/net8.0/VirusGame.Cli.dll
+/home/olivia3/VirusGame/VirusGame.Cli/bin/Debug/net8.0/VirusGame.Cli.pdb
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/VirusGame.Cli.GeneratedMSBuildEditorConfig.editorconfig
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/VirusGame.Cli.AssemblyInfoInputs.cache
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/VirusGame.Cli.AssemblyInfo.cs
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/VirusGame.Cli.csproj.CoreCompileInputs.cache
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/VirusGame.Cli.dll
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/refint/VirusGame.Cli.dll
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/VirusGame.Cli.pdb
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/VirusGame.Cli.genruntimeconfig.cache
+/home/olivia3/VirusGame/VirusGame.Cli/obj/Debug/net8.0/ref/VirusGame.Cli.dll
